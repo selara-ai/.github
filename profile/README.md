@@ -27,4 +27,5 @@ real.
 - Website: [selara.us](https://selara.us)
 - Capabilities: [selara.us/capabilities](https://selara.us/capabilities)
 - Contracting: [selara.us/contracting](https://selara.us/contracting)
+- LinkedIn: [linkedin.com/company/selara-ai](https://www.linkedin.com/company/selara-ai)
 - Email: [hello@selara.us](mailto:hello@selara.us)
